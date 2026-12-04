@@ -24,10 +24,10 @@ Aplicacion web desarrollada en Laravel aplicando el patron Modelo-Vista-Controla
 ## Capturas de pantalla del sistema funcionando
 
 ### Listado de destinos y filtro por departamento (/)
-![Listado de destinos y filtro por departamento](docs/capturas/01-listado-filtro.png)
+![Listado de destinos y filtro por departamento](docs/capturas/listado-filtro.png)
 
 ### Detalle de destino turistico (/destinos/{slug})
-![Detalle de destino turistico](docs/capturas/02-detalle-destino.png)
+![Detalle de destino turistico](docs/capturas/detalle-destino.png)
 
 ### Formulario de contacto y confirmacion (/contacto)
-![Formulario de contacto y confirmacion](docs/capturas/03-contacto-confirmacion.png)
+![Formulario de contacto y confirmacion](docs/capturas/contacto-confirmacion.png)
